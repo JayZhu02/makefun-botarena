@@ -1,0 +1,391 @@
+{
+  "seed": 42,
+  "hash": "0086ea022e5b14b9",
+  "botA": "Marge v1",
+  "botB": "Taktik v1",
+  "totals": {
+    "botA": 96,
+    "botB": 96
+  },
+  "winner": "draw",
+  "arena": {
+    "step": 9,
+    "leg": 0,
+    "index": 8,
+    "size": 5,
+    "cap": 28,
+    "cost": 15,
+    "reason": "lower valid bid",
+    "profit": 10,
+    "winner": "Marge v1",
+    "a": {
+      "bot": "Marge v1",
+      "seat": 0,
+      "score": 44,
+      "bid": 25,
+      "valid": true,
+      "capacity": 2,
+      "won": true
+    },
+    "b": {
+      "bot": "Taktik v1",
+      "seat": 1,
+      "score": 18,
+      "bid": 26,
+      "valid": true,
+      "capacity": 13,
+      "won": false
+    },
+    "recent": [
+      {
+        "leg": 1,
+        "n": 5,
+        "size": 4,
+        "cap": 19,
+        "cost": 12,
+        "bidA": null,
+        "bidB": 19,
+        "winner": "Taktik v1",
+        "profit": 7,
+        "reason": "only valid bid"
+      },
+      {
+        "leg": 1,
+        "n": 6,
+        "size": 3,
+        "cap": 27,
+        "cost": 9,
+        "bidA": 15,
+        "bidB": 15,
+        "winner": "Marge v1",
+        "profit": 6,
+        "reason": "tie — seat priority (seat 0)"
+      },
+      {
+        "leg": 1,
+        "n": 7,
+        "size": 4,
+        "cap": 22,
+        "cost": 12,
+        "bidA": 20,
+        "bidB": 20,
+        "winner": "Marge v1",
+        "profit": 8,
+        "reason": "tie — seat priority (seat 0)"
+      },
+      {
+        "leg": 1,
+        "n": 8,
+        "size": 3,
+        "cap": 13,
+        "cost": 9,
+        "bidA": null,
+        "bidB": 13,
+        "winner": "Taktik v1",
+        "profit": 4,
+        "reason": "only valid bid"
+      },
+      {
+        "leg": 1,
+        "n": 9,
+        "size": 5,
+        "cap": 28,
+        "cost": 15,
+        "bidA": 25,
+        "bidB": 26,
+        "winner": "Marge v1",
+        "profit": 10,
+        "reason": "lower valid bid"
+      }
+    ]
+  },
+  "replay": {
+    "step": 41,
+    "leg": 1,
+    "index": 10,
+    "size": 2,
+    "cap": 21,
+    "cost": 6,
+    "reason": "tie — seat priority (seat 0)",
+    "profit": 4,
+    "winner": "Taktik v1",
+    "a": {
+      "bot": "Marge v1",
+      "seat": 1,
+      "score": 80,
+      "bid": 10,
+      "valid": true,
+      "capacity": 8,
+      "won": false
+    },
+    "b": {
+      "bot": "Taktik v1",
+      "seat": 0,
+      "score": 76,
+      "bid": 10,
+      "valid": true,
+      "capacity": 10,
+      "won": true
+    },
+    "recent": [
+      {
+        "leg": 2,
+        "n": 7,
+        "size": 4,
+        "cap": 22,
+        "cost": 12,
+        "bidA": 20,
+        "bidB": 21,
+        "winner": "Marge v1",
+        "profit": 8,
+        "reason": "lower valid bid"
+      },
+      {
+        "leg": 2,
+        "n": 8,
+        "size": 3,
+        "cap": 13,
+        "cost": 9,
+        "bidA": null,
+        "bidB": null,
+        "winner": "—",
+        "profit": 0,
+        "reason": "no valid bid — both passed or bid invalid"
+      },
+      {
+        "leg": 2,
+        "n": 9,
+        "size": 5,
+        "cap": 28,
+        "cost": 15,
+        "bidA": 25,
+        "bidB": 26,
+        "winner": "Marge v1",
+        "profit": 10,
+        "reason": "lower valid bid"
+      },
+      {
+        "leg": 2,
+        "n": 10,
+        "size": 2,
+        "cap": 12,
+        "cost": 6,
+        "bidA": 10,
+        "bidB": 10,
+        "winner": "Taktik v1",
+        "profit": 4,
+        "reason": "tie — seat priority (seat 0)"
+      },
+      {
+        "leg": 2,
+        "n": 11,
+        "size": 2,
+        "cap": 21,
+        "cost": 6,
+        "bidA": 10,
+        "bidB": 10,
+        "winner": "Taktik v1",
+        "profit": 4,
+        "reason": "tie — seat priority (seat 0)"
+      }
+    ]
+  },
+  "board": [
+    {
+      "bot": "Marge v1",
+      "played": 8,
+      "won": 7,
+      "drawn": 0,
+      "lost": 1,
+      "leaguePoints": 21,
+      "totalScore": 760,
+      "avgScore": 95
+    },
+    {
+      "bot": "Taktik v1",
+      "played": 8,
+      "won": 6,
+      "drawn": 0,
+      "lost": 2,
+      "leaguePoints": 18,
+      "totalScore": 731,
+      "avgScore": 91.38
+    },
+    {
+      "bot": "Taktik v2",
+      "played": 8,
+      "won": 5,
+      "drawn": 0,
+      "lost": 3,
+      "leaguePoints": 15,
+      "totalScore": 761,
+      "avgScore": 95.13
+    },
+    {
+      "bot": "Zufall-fix v1",
+      "played": 8,
+      "won": 2,
+      "drawn": 0,
+      "lost": 6,
+      "leaguePoints": 6,
+      "totalScore": 510,
+      "avgScore": 63.75
+    },
+    {
+      "bot": "Sprint v1",
+      "played": 8,
+      "won": 0,
+      "drawn": 0,
+      "lost": 8,
+      "leaguePoints": 0,
+      "totalScore": 151,
+      "avgScore": 18.88
+    }
+  ],
+  "compare": {
+    "x": "Taktik v1",
+    "y": "Taktik v2",
+    "totals": {
+      "x": 244,
+      "y": 271,
+      "delta": 27,
+      "changedOrders": 55
+    },
+    "perOpponent": [
+      {
+        "opponent": "Sprint v1",
+        "x": {
+          "total": 78,
+          "opponentTotal": 26,
+          "result": "win",
+          "hash": "4deca773979b7cf0"
+        },
+        "y": {
+          "total": 93,
+          "opponentTotal": 26,
+          "result": "win",
+          "hash": "88a9852576f58bf6"
+        },
+        "delta": 15,
+        "changed": 12
+      },
+      {
+        "opponent": "Marge v1",
+        "x": {
+          "total": 63,
+          "opponentTotal": 94,
+          "result": "loss",
+          "hash": "ae457fd042ab667b"
+        },
+        "y": {
+          "total": 44,
+          "opponentTotal": 96,
+          "result": "loss",
+          "hash": "07ed710235d433b9"
+        },
+        "delta": -19,
+        "changed": 20
+      },
+      {
+        "opponent": "Zufall-fix v1",
+        "x": {
+          "total": 103,
+          "opponentTotal": 54,
+          "result": "win",
+          "hash": "ff7e42d4402d4d9f"
+        },
+        "y": {
+          "total": 134,
+          "opponentTotal": 62,
+          "result": "win",
+          "hash": "ef671c107c5a0bbb"
+        },
+        "delta": 31,
+        "changed": 23
+      }
+    ],
+    "changedSample": [
+      {
+        "opponent": "Sprint v1",
+        "leg": 1,
+        "n": 14,
+        "size": 1,
+        "cap": 20,
+        "x": "version +1",
+        "y": "opponent"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 1,
+        "n": 15,
+        "size": 4,
+        "cap": 18,
+        "x": "version +5",
+        "y": "version +6"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 1,
+        "n": 20,
+        "size": 2,
+        "cap": 23,
+        "x": "version +4",
+        "y": "version +5"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 1,
+        "n": 21,
+        "size": 1,
+        "cap": 23,
+        "x": "opponent",
+        "y": "version +2"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 1,
+        "n": 22,
+        "size": 3,
+        "cap": 18,
+        "x": "version +6",
+        "y": "version +8"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 1,
+        "n": 23,
+        "size": 2,
+        "cap": 26,
+        "x": "version +5",
+        "y": "version +6"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 1,
+        "n": 25,
+        "size": 2,
+        "cap": 17,
+        "x": "version +5",
+        "y": "version +7"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 2,
+        "n": 15,
+        "size": 4,
+        "cap": 18,
+        "x": "version +5",
+        "y": "version +6"
+      },
+      {
+        "opponent": "Sprint v1",
+        "leg": 2,
+        "n": 20,
+        "size": 2,
+        "cap": 23,
+        "x": "version +4",
+        "y": "version +5"
+      }
+    ]
+  }
+}
